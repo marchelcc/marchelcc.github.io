@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T22:19:09.962Z",
+  "updated": "2026-12-02T06:45:42.213Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -634,7 +634,7 @@
     "289070": {
       "name": "Sid Meier's Civilization VI",
       "playtimeForeverMinutes": 2681,
-      "playtime2WeeksMinutes": 47,
+      "playtime2WeeksMinutes": 0,
       "lastPlayedUnix": 1794971023,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/289070/9dc914132fec244adcede62fb8e7524a72a7398c.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/289070/header.jpg",
@@ -2452,8 +2452,8 @@
     "1422450": {
       "name": "Deadlock",
       "playtimeForeverMinutes": 3724,
-      "playtime2WeeksMinutes": 213,
-      "lastPlayedUnix": 1795243733,
+      "playtime2WeeksMinutes": 152,
+      "lastPlayedUnix": 1796193479,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1422450/f6da1420a173324d49bcd470fa3eee781ad0fa5e.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/library_600x900_2x.jpg"
@@ -3388,7 +3388,7 @@
     "2651330": {
       "name": "Intravenous 2: Mercenarism",
       "playtimeForeverMinutes": 8,
-      "playtime2WeeksMinutes": 1,
+      "playtime2WeeksMinutes": 0,
       "lastPlayedUnix": 1794867791,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2651330/a6630203b9b90c2bfc21046fbe9fd01db89a1b00.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2651330/header.jpg",
@@ -4140,6 +4140,15 @@
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4883580/6a693115800565b65e3bf9770a42fe6684d39398.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4883580/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4883580/library_600x900_2x.jpg"
+    },
+    "4896020": {
+      "name": "Blackout Jack Playtest",
+      "playtimeForeverMinutes": 15,
+      "playtime2WeeksMinutes": 0,
+      "lastPlayedUnix": 1786070133,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4896020/1d4da9d2060699b1550217f95b046ef9cd3eb573.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4896020/header.jpg",
+      "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4896020/library_600x900_2x.jpg"
     }
   },
   "achievements": {
