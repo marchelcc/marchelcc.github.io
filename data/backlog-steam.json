@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T06:45:42.213Z",
+  "updated": "2026-12-03T11:14:23.712Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -1380,9 +1380,9 @@
     },
     "632360": {
       "name": "Risk of Rain 2",
-      "playtimeForeverMinutes": 4489,
-      "playtime2WeeksMinutes": 0,
-      "lastPlayedUnix": 1793941619,
+      "playtimeForeverMinutes": 4532,
+      "playtime2WeeksMinutes": 42,
+      "lastPlayedUnix": 1796199117,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/632360/0b809ac6f25e6570fecae5fc47bca0139a7bf70c.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/632360/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/632360/library_600x900_2x.jpg"
@@ -2451,9 +2451,9 @@
     },
     "1422450": {
       "name": "Deadlock",
-      "playtimeForeverMinutes": 3724,
-      "playtime2WeeksMinutes": 152,
-      "lastPlayedUnix": 1796193479,
+      "playtimeForeverMinutes": 3802,
+      "playtime2WeeksMinutes": 230,
+      "lastPlayedUnix": 1796266522,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1422450/f6da1420a173324d49bcd470fa3eee781ad0fa5e.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/library_600x900_2x.jpg"
@@ -3828,9 +3828,9 @@
     },
     "3405340": {
       "name": "Megabonk",
-      "playtimeForeverMinutes": 1028,
-      "playtime2WeeksMinutes": 0,
-      "lastPlayedUnix": 1787969965,
+      "playtimeForeverMinutes": 1058,
+      "playtime2WeeksMinutes": 30,
+      "lastPlayedUnix": 1796200959,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3405340/8e0ff36cdb1076d69347a2796c7ef5ee18b2fee8.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3405340/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3405340/library_600x900_2x.jpg"
