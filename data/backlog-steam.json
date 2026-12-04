@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T11:14:23.712Z",
+  "updated": "2026-12-04T17:51:21.068Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -2452,7 +2452,7 @@
     "1422450": {
       "name": "Deadlock",
       "playtimeForeverMinutes": 3802,
-      "playtime2WeeksMinutes": 230,
+      "playtime2WeeksMinutes": 167,
       "lastPlayedUnix": 1796266522,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1422450/f6da1420a173324d49bcd470fa3eee781ad0fa5e.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/header.jpg",
