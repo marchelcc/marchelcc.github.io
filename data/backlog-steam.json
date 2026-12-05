@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T17:51:21.068Z",
+  "updated": "2026-12-05T17:52:34.758Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -787,7 +787,7 @@
     "359870": {
       "name": "FINAL FANTASY X/X-2 HD Remaster",
       "playtimeForeverMinutes": 1090,
-      "playtime2WeeksMinutes": 108,
+      "playtime2WeeksMinutes": 0,
       "lastPlayedUnix": 1795210732,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/359870/86616d56239e83099e90940c8c9424489aee2ceb.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/359870/header.jpg",
@@ -2452,7 +2452,7 @@
     "1422450": {
       "name": "Deadlock",
       "playtimeForeverMinutes": 3802,
-      "playtime2WeeksMinutes": 167,
+      "playtime2WeeksMinutes": 78,
       "lastPlayedUnix": 1796266522,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1422450/f6da1420a173324d49bcd470fa3eee781ad0fa5e.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/header.jpg",
