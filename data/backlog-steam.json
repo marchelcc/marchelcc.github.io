@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:52:34.758Z",
+  "updated": "2026-12-06T17:45:55.629Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -544,7 +544,7 @@
     "250900": {
       "name": "The Binding of Isaac: Rebirth",
       "playtimeForeverMinutes": 279,
-      "playtime2WeeksMinutes": 6,
+      "playtime2WeeksMinutes": 0,
       "lastPlayedUnix": 1795315998,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/250900/16d46c8630499bfc54d20745ac90786a302cd643.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/250900/header.jpg",
