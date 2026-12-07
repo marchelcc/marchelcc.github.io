@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:45:55.629Z",
+  "updated": "2026-12-07T22:42:42.695Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -213,7 +213,7 @@
       "playtimeForeverMinutes": 127,
       "playtime2WeeksMinutes": 0,
       "lastPlayedUnix": 1779865399,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4000/4a6f25cfa2426445d0d9d6e233408de4d371ce8b.jpg",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4000/68078a0db9730232d72798ff40edda3fa38c512c.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4000/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4000/library_600x900_2x.jpg"
     },
@@ -1963,6 +1963,15 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/library_600x900_2x.jpg"
     },
+    "1091500": {
+      "name": "Cyberpunk 2077",
+      "playtimeForeverMinutes": 155,
+      "playtime2WeeksMinutes": 155,
+      "lastPlayedUnix": 1796631102,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1091500/6897c3848f3e0350d512f59d5bae174a1e3739f9.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
+      "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/library_600x900_2x.jpg"
+    },
     "1092790": {
       "name": "Inscryption",
       "playtimeForeverMinutes": 0,
@@ -2070,6 +2079,15 @@
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1172620/f95f362708fc326511c5d86566c447ee625bf776.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172620/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172620/library_600x900_2x.jpg"
+    },
+    "1174180": {
+      "name": "Red Dead Redemption 2",
+      "playtimeForeverMinutes": 8,
+      "playtime2WeeksMinutes": 8,
+      "lastPlayedUnix": 1796621498,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1174180/5106abd9c1187a97f23295a0ba9470c94804ec6c.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
+      "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_600x900_2x.jpg"
     },
     "1176710": {
       "name": "Space Crew: Legendary Edition",
@@ -3730,7 +3748,7 @@
     "3124540": {
       "name": "Far Far West",
       "playtimeForeverMinutes": 426,
-      "playtime2WeeksMinutes": 1,
+      "playtime2WeeksMinutes": 0,
       "lastPlayedUnix": 1795463993,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3124540/a0a5e461c215c2a8916f42111ce41fa887cbec71.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3124540/header.jpg",
