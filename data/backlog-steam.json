@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T22:42:42.695Z",
+  "updated": "2026-12-08T21:16:16.410Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -1965,9 +1965,9 @@
     },
     "1091500": {
       "name": "Cyberpunk 2077",
-      "playtimeForeverMinutes": 155,
-      "playtime2WeeksMinutes": 155,
-      "lastPlayedUnix": 1796631102,
+      "playtimeForeverMinutes": 323,
+      "playtime2WeeksMinutes": 323,
+      "lastPlayedUnix": 1796720026,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1091500/6897c3848f3e0350d512f59d5bae174a1e3739f9.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/library_600x900_2x.jpg"
