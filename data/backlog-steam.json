@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T21:16:16.410Z",
+  "updated": "2026-12-09T23:58:58.549Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -1840,7 +1840,7 @@
     "1029780": {
       "name": "Going Medieval",
       "playtimeForeverMinutes": 2640,
-      "playtime2WeeksMinutes": 68,
+      "playtime2WeeksMinutes": 55,
       "lastPlayedUnix": 1795654477,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1029780/3eec57d783c54036166564e195039b20f600a52f.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1029780/header.jpg",
