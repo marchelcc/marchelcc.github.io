@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T23:58:58.549Z",
+  "updated": "2026-12-11T02:29:16.837Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -1840,7 +1840,7 @@
     "1029780": {
       "name": "Going Medieval",
       "playtimeForeverMinutes": 2640,
-      "playtime2WeeksMinutes": 55,
+      "playtime2WeeksMinutes": 0,
       "lastPlayedUnix": 1795654477,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1029780/3eec57d783c54036166564e195039b20f600a52f.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1029780/header.jpg",
@@ -1965,9 +1965,9 @@
     },
     "1091500": {
       "name": "Cyberpunk 2077",
-      "playtimeForeverMinutes": 323,
-      "playtime2WeeksMinutes": 323,
-      "lastPlayedUnix": 1796720026,
+      "playtimeForeverMinutes": 649,
+      "playtime2WeeksMinutes": 649,
+      "lastPlayedUnix": 1796891563,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1091500/6897c3848f3e0350d512f59d5bae174a1e3739f9.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/library_600x900_2x.jpg"
