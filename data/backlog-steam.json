@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T02:29:16.837Z",
+  "updated": "2026-12-12T02:20:55.165Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -1965,9 +1965,9 @@
     },
     "1091500": {
       "name": "Cyberpunk 2077",
-      "playtimeForeverMinutes": 649,
-      "playtime2WeeksMinutes": 649,
-      "lastPlayedUnix": 1796891563,
+      "playtimeForeverMinutes": 716,
+      "playtime2WeeksMinutes": 716,
+      "lastPlayedUnix": 1796979814,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1091500/6897c3848f3e0350d512f59d5bae174a1e3739f9.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/library_600x900_2x.jpg"
@@ -2082,9 +2082,9 @@
     },
     "1174180": {
       "name": "Red Dead Redemption 2",
-      "playtimeForeverMinutes": 8,
-      "playtime2WeeksMinutes": 8,
-      "lastPlayedUnix": 1796621498,
+      "playtimeForeverMinutes": 177,
+      "playtime2WeeksMinutes": 177,
+      "lastPlayedUnix": 1797031449,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1174180/5106abd9c1187a97f23295a0ba9470c94804ec6c.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_600x900_2x.jpg"
@@ -4167,6 +4167,15 @@
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4896020/1d4da9d2060699b1550217f95b046ef9cd3eb573.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4896020/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4896020/library_600x900_2x.jpg"
+    },
+    "5008520": {
+      "name": "EXODUS Demo",
+      "playtimeForeverMinutes": 78,
+      "playtime2WeeksMinutes": 78,
+      "lastPlayedUnix": 1796975698,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/5008520/43c548178a48c22cadba8a08df950655353b4041.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5008520/header.jpg",
+      "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5008520/library_600x900_2x.jpg"
     }
   },
   "achievements": {
