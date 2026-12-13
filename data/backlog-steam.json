@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T02:20:55.165Z",
+  "updated": "2026-12-13T01:02:59.396Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -1965,9 +1965,9 @@
     },
     "1091500": {
       "name": "Cyberpunk 2077",
-      "playtimeForeverMinutes": 716,
-      "playtime2WeeksMinutes": 716,
-      "lastPlayedUnix": 1796979814,
+      "playtimeForeverMinutes": 754,
+      "playtime2WeeksMinutes": 754,
+      "lastPlayedUnix": 1797119290,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1091500/6897c3848f3e0350d512f59d5bae174a1e3739f9.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/library_600x900_2x.jpg"
@@ -2082,9 +2082,9 @@
     },
     "1174180": {
       "name": "Red Dead Redemption 2",
-      "playtimeForeverMinutes": 177,
-      "playtime2WeeksMinutes": 177,
-      "lastPlayedUnix": 1797031449,
+      "playtimeForeverMinutes": 493,
+      "playtime2WeeksMinutes": 493,
+      "lastPlayedUnix": 1797117062,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1174180/5106abd9c1187a97f23295a0ba9470c94804ec6c.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_600x900_2x.jpg"
