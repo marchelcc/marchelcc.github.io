@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:14:37.919Z",
+  "updated": "2026-12-16T19:23:33.397Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -1381,7 +1381,7 @@
     "632360": {
       "name": "Risk of Rain 2",
       "playtimeForeverMinutes": 4532,
-      "playtime2WeeksMinutes": 42,
+      "playtime2WeeksMinutes": 0,
       "lastPlayedUnix": 1796199117,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/632360/0b809ac6f25e6570fecae5fc47bca0139a7bf70c.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/632360/header.jpg",
@@ -2082,9 +2082,9 @@
     },
     "1174180": {
       "name": "Red Dead Redemption 2",
-      "playtimeForeverMinutes": 1090,
-      "playtime2WeeksMinutes": 1090,
-      "lastPlayedUnix": 1797393065,
+      "playtimeForeverMinutes": 1345,
+      "playtime2WeeksMinutes": 1345,
+      "lastPlayedUnix": 1797408343,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1174180/5106abd9c1187a97f23295a0ba9470c94804ec6c.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_600x900_2x.jpg"
@@ -2470,7 +2470,7 @@
     "1422450": {
       "name": "Deadlock",
       "playtimeForeverMinutes": 3802,
-      "playtime2WeeksMinutes": 78,
+      "playtime2WeeksMinutes": 40,
       "lastPlayedUnix": 1797288227,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1422450/f6da1420a173324d49bcd470fa3eee781ad0fa5e.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/header.jpg",
@@ -3847,7 +3847,7 @@
     "3405340": {
       "name": "Megabonk",
       "playtimeForeverMinutes": 1058,
-      "playtime2WeeksMinutes": 30,
+      "playtime2WeeksMinutes": 0,
       "lastPlayedUnix": 1796200959,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3405340/8e0ff36cdb1076d69347a2796c7ef5ee18b2fee8.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3405340/header.jpg",
