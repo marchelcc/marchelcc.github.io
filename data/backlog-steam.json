@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:27:51.498Z",
+  "updated": "2026-12-16T04:14:37.919Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -2082,9 +2082,9 @@
     },
     "1174180": {
       "name": "Red Dead Redemption 2",
-      "playtimeForeverMinutes": 960,
-      "playtime2WeeksMinutes": 960,
-      "lastPlayedUnix": 1797314374,
+      "playtimeForeverMinutes": 1090,
+      "playtime2WeeksMinutes": 1090,
+      "lastPlayedUnix": 1797393065,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1174180/5106abd9c1187a97f23295a0ba9470c94804ec6c.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_600x900_2x.jpg"
