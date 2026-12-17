@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:23:33.397Z",
+  "updated": "2026-12-17T15:43:13.895Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -2082,9 +2082,9 @@
     },
     "1174180": {
       "name": "Red Dead Redemption 2",
-      "playtimeForeverMinutes": 1345,
-      "playtime2WeeksMinutes": 1345,
-      "lastPlayedUnix": 1797408343,
+      "playtimeForeverMinutes": 1629,
+      "playtime2WeeksMinutes": 1629,
+      "lastPlayedUnix": 1797490158,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1174180/5106abd9c1187a97f23295a0ba9470c94804ec6c.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_600x900_2x.jpg"
@@ -2427,7 +2427,7 @@
       "playtimeForeverMinutes": 209,
       "playtime2WeeksMinutes": 0,
       "lastPlayedUnix": 1794195197,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1371980/8b383999493fa60adbbda2a5a5714805d9d7c913.jpg",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1371980/b24e20327ed983baa1104fb10079502a9b0e4139.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1371980/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1371980/library_600x900_2x.jpg"
     },
@@ -2470,7 +2470,7 @@
     "1422450": {
       "name": "Deadlock",
       "playtimeForeverMinutes": 3802,
-      "playtime2WeeksMinutes": 40,
+      "playtime2WeeksMinutes": 1,
       "lastPlayedUnix": 1797288227,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1422450/f6da1420a173324d49bcd470fa3eee781ad0fa5e.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/header.jpg",
@@ -4167,15 +4167,6 @@
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4896020/1d4da9d2060699b1550217f95b046ef9cd3eb573.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4896020/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4896020/library_600x900_2x.jpg"
-    },
-    "5008520": {
-      "name": "EXODUS Demo",
-      "playtimeForeverMinutes": 78,
-      "playtime2WeeksMinutes": 78,
-      "lastPlayedUnix": 1796975698,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/5008520/43c548178a48c22cadba8a08df950655353b4041.jpg",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5008520/header.jpg",
-      "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5008520/library_600x900_2x.jpg"
     }
   },
   "achievements": {
