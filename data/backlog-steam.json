@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:43:13.895Z",
+  "updated": "2026-12-18T15:41:20.004Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -315,6 +315,15 @@
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/49520/a3f4945226e69b6196074df4c776e342d3e5a3be.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/49520/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/49520/library_600x900_2x.jpg"
+    },
+    "99900": {
+      "name": "Spiral Knights",
+      "playtimeForeverMinutes": 7,
+      "playtime2WeeksMinutes": 0,
+      "lastPlayedUnix": 1669519234,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/99900/d4b1a783f64871474bacfec6b33307e56fa665f7.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/99900/header.jpg",
+      "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/99900/library_600x900_2x.jpg"
     },
     "105600": {
       "name": "Terraria",
@@ -633,9 +642,9 @@
     },
     "289070": {
       "name": "Sid Meier's Civilization VI",
-      "playtimeForeverMinutes": 2681,
-      "playtime2WeeksMinutes": 0,
-      "lastPlayedUnix": 1794971023,
+      "playtimeForeverMinutes": 2911,
+      "playtime2WeeksMinutes": 229,
+      "lastPlayedUnix": 1797568136,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/289070/9dc914132fec244adcede62fb8e7524a72a7398c.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/289070/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/289070/library_600x900_2x.jpg"
@@ -1299,9 +1308,9 @@
     },
     "594650": {
       "name": "Hunt: Showdown 1896",
-      "playtimeForeverMinutes": 884,
-      "playtime2WeeksMinutes": 0,
-      "lastPlayedUnix": 1789514962,
+      "playtimeForeverMinutes": 924,
+      "playtime2WeeksMinutes": 39,
+      "lastPlayedUnix": 1797575098,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/594650/06c70772db40f714537f4d80c11859a68560a6b3.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/594650/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/594650/library_600x900_2x.jpg"
@@ -2082,9 +2091,9 @@
     },
     "1174180": {
       "name": "Red Dead Redemption 2",
-      "playtimeForeverMinutes": 1629,
-      "playtime2WeeksMinutes": 1629,
-      "lastPlayedUnix": 1797490158,
+      "playtimeForeverMinutes": 1763,
+      "playtime2WeeksMinutes": 1763,
+      "lastPlayedUnix": 1797583163,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1174180/5106abd9c1187a97f23295a0ba9470c94804ec6c.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_600x900_2x.jpg"
