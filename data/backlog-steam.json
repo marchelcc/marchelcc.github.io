@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T14:55:57.906Z",
+  "updated": "2026-12-20T15:10:57.698Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -2091,9 +2091,9 @@
     },
     "1174180": {
       "name": "Red Dead Redemption 2",
-      "playtimeForeverMinutes": 2161,
-      "playtime2WeeksMinutes": 2161,
-      "lastPlayedUnix": 1797677444,
+      "playtimeForeverMinutes": 2422,
+      "playtime2WeeksMinutes": 2422,
+      "lastPlayedUnix": 1797763117,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1174180/5106abd9c1187a97f23295a0ba9470c94804ec6c.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_600x900_2x.jpg"
@@ -4176,6 +4176,15 @@
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4896020/1d4da9d2060699b1550217f95b046ef9cd3eb573.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4896020/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4896020/library_600x900_2x.jpg"
+    },
+    "5711280": {
+      "name": "Vampire Party",
+      "playtimeForeverMinutes": 0,
+      "playtime2WeeksMinutes": 0,
+      "lastPlayedUnix": null,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/5711280/0fa7ff629242649b950b3194415bdd26b15d7da1.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5711280/header.jpg",
+      "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5711280/library_600x900_2x.jpg"
     }
   },
   "achievements": {
