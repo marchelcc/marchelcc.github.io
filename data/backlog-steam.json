@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:10:57.698Z",
+  "updated": "2026-12-21T18:48:59.121Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -1975,7 +1975,7 @@
     "1091500": {
       "name": "Cyberpunk 2077",
       "playtimeForeverMinutes": 754,
-      "playtime2WeeksMinutes": 754,
+      "playtime2WeeksMinutes": 598,
       "lastPlayedUnix": 1797119290,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1091500/6897c3848f3e0350d512f59d5bae174a1e3739f9.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
@@ -2092,7 +2092,7 @@
     "1174180": {
       "name": "Red Dead Redemption 2",
       "playtimeForeverMinutes": 2422,
-      "playtime2WeeksMinutes": 2422,
+      "playtime2WeeksMinutes": 2414,
       "lastPlayedUnix": 1797763117,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1174180/5106abd9c1187a97f23295a0ba9470c94804ec6c.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
@@ -2478,9 +2478,9 @@
     },
     "1422450": {
       "name": "Deadlock",
-      "playtimeForeverMinutes": 3802,
-      "playtime2WeeksMinutes": 1,
-      "lastPlayedUnix": 1797288227,
+      "playtimeForeverMinutes": 3848,
+      "playtime2WeeksMinutes": 46,
+      "lastPlayedUnix": 1797839271,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1422450/f6da1420a173324d49bcd470fa3eee781ad0fa5e.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/library_600x900_2x.jpg"
@@ -3843,6 +3843,15 @@
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3293010/0260d6785cf1cab2aab9d490f42224f98bab9472.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3293010/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3293010/library_600x900_2x.jpg"
+    },
+    "3333850": {
+      "name": "Arkheron",
+      "playtimeForeverMinutes": 35,
+      "playtime2WeeksMinutes": 35,
+      "lastPlayedUnix": 1797836223,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3333850/c82a6769fd034d14f1687ff276fa7a8fe0ddf4b1.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3333850/header.jpg",
+      "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3333850/library_600x900_2x.jpg"
     },
     "3404800": {
       "name": "Chrono Odyssey Playtest",
