@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:48:59.121Z",
+  "updated": "2026-12-22T16:36:34.392Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -1974,9 +1974,9 @@
     },
     "1091500": {
       "name": "Cyberpunk 2077",
-      "playtimeForeverMinutes": 754,
-      "playtime2WeeksMinutes": 598,
-      "lastPlayedUnix": 1797119290,
+      "playtimeForeverMinutes": 847,
+      "playtime2WeeksMinutes": 523,
+      "lastPlayedUnix": 1797917848,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1091500/6897c3848f3e0350d512f59d5bae174a1e3739f9.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/library_600x900_2x.jpg"
@@ -2091,9 +2091,9 @@
     },
     "1174180": {
       "name": "Red Dead Redemption 2",
-      "playtimeForeverMinutes": 2422,
-      "playtime2WeeksMinutes": 2414,
-      "lastPlayedUnix": 1797763117,
+      "playtimeForeverMinutes": 2488,
+      "playtime2WeeksMinutes": 2479,
+      "lastPlayedUnix": 1797909330,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1174180/5106abd9c1187a97f23295a0ba9470c94804ec6c.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_600x900_2x.jpg"
@@ -2478,9 +2478,9 @@
     },
     "1422450": {
       "name": "Deadlock",
-      "playtimeForeverMinutes": 3848,
-      "playtime2WeeksMinutes": 46,
-      "lastPlayedUnix": 1797839271,
+      "playtimeForeverMinutes": 3898,
+      "playtime2WeeksMinutes": 95,
+      "lastPlayedUnix": 1797900999,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1422450/f6da1420a173324d49bcd470fa3eee781ad0fa5e.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/library_600x900_2x.jpg"
@@ -3903,7 +3903,7 @@
       "playtimeForeverMinutes": 220,
       "playtime2WeeksMinutes": 0,
       "lastPlayedUnix": 1785291138,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3513350/b2065aa2b618ff4b310e929024baf237a3d58ff9.jpg",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3513350/79fe18fae8c065ffcfa08db28be5c1b60570f250.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3513350/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3513350/library_600x900_2x.jpg"
     },
