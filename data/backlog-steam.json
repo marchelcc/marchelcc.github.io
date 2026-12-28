@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T15:59:12.173Z",
+  "updated": "2026-12-28T19:56:19.712Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -451,6 +451,15 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/220700/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/220700/library_600x900_2x.jpg"
     },
+    "222880": {
+      "name": "Insurgency",
+      "playtimeForeverMinutes": 67,
+      "playtime2WeeksMinutes": 67,
+      "lastPlayedUnix": 1798448220,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/222880/b072fc4239951c1952f4877edde340419438b528.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/222880/header.jpg",
+      "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/222880/library_600x900_2x.jpg"
+    },
     "226620": {
       "name": "Desktop Dungeons",
       "playtimeForeverMinutes": 0,
@@ -738,6 +747,15 @@
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/315210/1c0ed772f3b98f58c60f5077bce058a277a944c3.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/315210/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/315210/library_600x900_2x.jpg"
+    },
+    "319140": {
+      "name": "Xeodrifter™",
+      "playtimeForeverMinutes": 0,
+      "playtime2WeeksMinutes": 0,
+      "lastPlayedUnix": null,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/319140/6309c2a443de4bac541e74932f565d9e905f85a1.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/319140/header.jpg",
+      "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/319140/library_600x900_2x.jpg"
     },
     "320040": {
       "name": "Moon Hunters",
@@ -1143,6 +1161,15 @@
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/504390/3ca91af714b05e9bb192cffd18fe0b5fb9d9ff71.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/504390/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/504390/library_600x900_2x.jpg"
+    },
+    "505460": {
+      "name": "Foxhole",
+      "playtimeForeverMinutes": 49,
+      "playtime2WeeksMinutes": 49,
+      "lastPlayedUnix": 1798451304,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/505460/69f274102aa347f7c22c4e6b9bb02dd20ee976e0.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/505460/header.jpg",
+      "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/505460/library_600x900_2x.jpg"
     },
     "531640": {
       "name": "Eternal Card Game",
@@ -2091,9 +2118,9 @@
     },
     "1174180": {
       "name": "Red Dead Redemption 2",
-      "playtimeForeverMinutes": 3320,
-      "playtime2WeeksMinutes": 2826,
-      "lastPlayedUnix": 1798267917,
+      "playtimeForeverMinutes": 3336,
+      "playtime2WeeksMinutes": 2555,
+      "lastPlayedUnix": 1798442054,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1174180/5106abd9c1187a97f23295a0ba9470c94804ec6c.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_600x900_2x.jpg"
@@ -2205,6 +2232,15 @@
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1237970/d73c7e572859bd7490947d1aeab5c33eda18fd64.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1237970/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1237970/library_600x900_2x.jpg"
+    },
+    "1238840": {
+      "name": "Battlefield™ 1",
+      "playtimeForeverMinutes": 0,
+      "playtime2WeeksMinutes": 0,
+      "lastPlayedUnix": null,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1238840/325c78f6940b57a43b65468d2dc10e22601b0ec5.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1238840/header.jpg",
+      "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1238840/library_600x900_2x.jpg"
     },
     "1240440": {
       "name": "Halo Infinite",
@@ -3342,9 +3378,9 @@
     },
     "2486740": {
       "name": "Sledders",
-      "playtimeForeverMinutes": 0,
-      "playtime2WeeksMinutes": 0,
-      "lastPlayedUnix": null,
+      "playtimeForeverMinutes": 43,
+      "playtime2WeeksMinutes": 43,
+      "lastPlayedUnix": 1798439916,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2486740/2f1f6148911708887958b4a34b6fe8d74664b839.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2486740/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2486740/library_600x900_2x.jpg"
