@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T19:56:19.712Z",
+  "updated": "2026-12-29T17:04:52.113Z",
   "games": {
     "10": {
       "name": "Counter-Strike",
@@ -192,9 +192,9 @@
     },
     "730": {
       "name": "Counter-Strike 2",
-      "playtimeForeverMinutes": 854,
-      "playtime2WeeksMinutes": 0,
-      "lastPlayedUnix": 1789517471,
+      "playtimeForeverMinutes": 928,
+      "playtime2WeeksMinutes": 73,
+      "lastPlayedUnix": 1798521132,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/730/8dbc71957312bbd3baea65848b545be9eae2a355.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/library_600x900_2x.jpg"
@@ -453,9 +453,9 @@
     },
     "222880": {
       "name": "Insurgency",
-      "playtimeForeverMinutes": 67,
-      "playtime2WeeksMinutes": 67,
-      "lastPlayedUnix": 1798448220,
+      "playtimeForeverMinutes": 119,
+      "playtime2WeeksMinutes": 119,
+      "lastPlayedUnix": 1798516535,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/222880/b072fc4239951c1952f4877edde340419438b528.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/222880/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/222880/library_600x900_2x.jpg"
@@ -2119,7 +2119,7 @@
     "1174180": {
       "name": "Red Dead Redemption 2",
       "playtimeForeverMinutes": 3336,
-      "playtime2WeeksMinutes": 2555,
+      "playtime2WeeksMinutes": 2297,
       "lastPlayedUnix": 1798442054,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1174180/5106abd9c1187a97f23295a0ba9470c94804ec6c.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
@@ -2235,9 +2235,9 @@
     },
     "1238840": {
       "name": "Battlefield™ 1",
-      "playtimeForeverMinutes": 0,
-      "playtime2WeeksMinutes": 0,
-      "lastPlayedUnix": null,
+      "playtimeForeverMinutes": 1,
+      "playtime2WeeksMinutes": 1,
+      "lastPlayedUnix": 1798511730,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1238840/325c78f6940b57a43b65468d2dc10e22601b0ec5.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1238840/header.jpg",
       "libraryUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1238840/library_600x900_2x.jpg"
